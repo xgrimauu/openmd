@@ -130,6 +130,12 @@ Native compile:
 
 Tagging `v*` (for example `v0.1.0`) triggers GitHub Actions to build and publish native binaries.
 
+You can run the full release/tag push flow with one command:
+
+```bash
+make release VERSION=v0.1.0
+```
+
 Workflow outputs:
 
 - `openmd-darwin-arm64.tar.gz`

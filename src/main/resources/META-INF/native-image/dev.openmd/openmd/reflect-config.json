@@ -1,0 +1,76 @@
+[
+  {
+    "name": "com.vladsch.flexmark.util.ast.TextContainer$Flags",
+    "allPublicFields": true
+  },
+  {
+    "name": "com.vladsch.flexmark.util.sequence.BasedOptionsHolder$Options",
+    "allPublicFields": true
+  },
+  {
+    "name": "com.vladsch.flexmark.util.sequence.LineAppendable$Options",
+    "allPublicFields": true
+  },
+  {
+    "name": "com.vladsch.flexmark.util.sequence.LineInfo$Flags",
+    "allPublicFields": true
+  },
+  {
+    "name": "com.vladsch.flexmark.util.sequence.builder.ISegmentBuilder$Options",
+    "allPublicFields": true
+  },
+  {
+    "name": "dev.openmd.model.ThemePalette",
+    "allDeclaredFields": true,
+    "queryAllDeclaredMethods": true,
+    "queryAllDeclaredConstructors": true,
+    "methods": [
+      {
+        "name": "key",
+        "parameterTypes": []
+      },
+      {
+        "name": "label",
+        "parameterTypes": []
+      },
+      {
+        "name": "highlightStylesheet",
+        "parameterTypes": []
+      },
+      {
+        "name": "colors",
+        "parameterTypes": []
+      }
+    ]
+  },
+  {
+    "name": "dev.openmd.service.ThemeConfigService$ConfigPayload",
+    "allDeclaredFields": true,
+    "queryAllDeclaredMethods": true,
+    "queryAllDeclaredConstructors": true,
+    "methods": [
+      {
+        "name": "<init>",
+        "parameterTypes": [
+          "java.lang.String"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "dev.openmd.service.ThemeConfigService$ThemePayload",
+    "allDeclaredFields": true,
+    "queryAllDeclaredMethods": true,
+    "queryAllDeclaredConstructors": true,
+    "methods": [
+      {
+        "name": "<init>",
+        "parameterTypes": [
+          "java.lang.String",
+          "java.lang.String",
+          "java.util.Map"
+        ]
+      }
+    ]
+  }
+]
